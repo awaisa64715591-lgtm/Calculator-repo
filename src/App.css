@@ -1,0 +1,28 @@
+.buttoncontainer {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.buttoncontainer button {
+  height: 60px;
+  font-size: 20px;
+  border-radius: 10px;
+  border: none;
+  background: #2a2a2a;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.buttoncontainer button:hover {
+  background: #444;
+}
+
+.buttoncontainer button:active {
+  transform: scale(0.95);
+}
+
+.zero {
+  grid-column: span 2;
+}

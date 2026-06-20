@@ -1,0 +1,22 @@
+.container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #1e1e2f, #2b2b45);
+  font-family: Arial, sans-serif;
+}
+
+.title {
+  color: white;
+  margin-bottom: 20px;
+}
+
+.calculator {
+  width: 320px;
+  padding: 20px;
+  border-radius: 15px;
+  background: #111;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
